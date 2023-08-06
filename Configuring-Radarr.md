@@ -2,8 +2,8 @@ Radarr can be used as a download client for Movies.
 
 ### Configuring Radarr
 
-- [Connecting Requestrr to Radarr](https://github.com/darkalfx/requestrr/wiki/Configuring-Radarr#connecting-requestrr-to-radarr)
-- [Configuring Extra Settings](https://github.com/darkalfx/requestrr/wiki/Configuring-Radarr#configuring-extra-settings)
+- [Connecting Requestrr to Radarr](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#connecting-requestrr-to-radarr)
+- [Configuring Extra Settings](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#configuring-extra-settings)
 
 ## Connecting Requestrr to Radarr
 
