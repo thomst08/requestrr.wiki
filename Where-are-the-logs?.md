@@ -1,8 +1,8 @@
 # Table of Contents:
 
-- [Unraid](https://github.com/darkalfx/requestrr/wiki/Where-are-the-logs%3F#Unraid)
-- [Docker](https://github.com/darkalfx/requestrr/wiki/Where-are-the-logs%3F#Docker)
-- [Linux/Windows/macOS](https://github.com/darkalfx/requestrr/wiki/Where-are-the-logs%3F#linuxwindowsmacos)
+- [Unraid](https://github.com/darkalfx/thomst08/wiki/Where-are-the-logs%3F#Unraid)
+- [Docker](https://github.com/darkalfx/thomst08/wiki/Where-are-the-logs%3F#Docker)
+- [Linux/Windows/macOS](https://github.com/thomst08/requestrr/wiki/Where-are-the-logs%3F#linuxwindowsmacos)
 
 ## Unraid
 If you click on the container and you look to the far right, theres a log button, this should allow you to view the logs.
