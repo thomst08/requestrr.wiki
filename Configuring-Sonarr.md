@@ -2,8 +2,8 @@ Sonarr can be used as a download client for TV Shows.
 
 ### Configuring Sonarr
 
-- [Connecting Requestrr to Sonarr](https://github.com/darkalfx/requestrr/wiki/Configuring-Sonarr#connecting-requestrr-to-sonarr)
-- [Configuring Extra Settings](https://github.com/darkalfx/requestrr/wiki/Configuring-Sonarr#configuring-extra-settings)
+- [Connecting Requestrr to Sonarr](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#connecting-requestrr-to-sonarr)
+- [Configuring Extra Settings](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#configuring-extra-settings)
 
 ## Connecting Requestrr to Sonarr
 
