@@ -1,10 +1,10 @@
 # Table of Contents:
 
-- [Unraid](https://github.com/darkalfx/requestrr/wiki/Installation#unraid)
-- [Docker](https://github.com/darkalfx/requestrr/wiki/Installation#docker)
-- [Linux](https://github.com/darkalfx/requestrr/wiki/Installation#linux)
-- [Windows](https://github.com/darkalfx/requestrr/wiki/Installation#windows)
-- [macOS](https://github.com/darkalfx/requestrr/wiki/Installation#macos)
+- [Unraid](https://github.com/thomst08/requestrr/wiki/Installation#unraid)
+- [Docker](https://github.com/thomst08/requestrr/wiki/Installation#docker)
+- [Linux](https://github.com/thomst08/requestrr/wiki/Installation#linux)
+- [Windows](https://github.com/thomst08/requestrr/wiki/Installation#windows)
+- [macOS](https://github.com/thomst08/requestrr/wiki/Installation#macos)
 
 ## Unraid
 Install the [Unraid Communication Applications Plugin](https://forums.unraid.net/topic/38582-plug-in-community-applications/), then inside the plugin search for Requestrr and then click download.
@@ -42,7 +42,7 @@ Then run the docker command shown in the docker installation section to re-insta
 
 ## Linux
 
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
+Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
@@ -85,7 +85,7 @@ Make sure that you have stopped Requestrr, then download the latest version of R
 
 ## Windows
 
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
+Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases).
 Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
@@ -96,7 +96,7 @@ Make sure that you have stopped Requestrr, then download the latest version of R
 
 ## macOS
 
-Download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases).
+Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
