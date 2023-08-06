@@ -7,7 +7,6 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 
 - [Installation](https://github.com/thomst08/requestrr/wiki/Installation)
 - [Connecting the bot to Discord](https://github.com/thomst08/requestrr/wiki/Connecting-the-bot-to-Discord)
-- [How to use the bot with Apple's Siri (Temporarily disabled)](https://github.com/thomst08/requestrr/wiki/How-to-use-Apple's-Siri)
 - [Configuring Radarr](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr)
 - [Configuring Sonarr](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr)
 - [Configuring Overseerr](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr)
