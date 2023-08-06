@@ -2,8 +2,8 @@ Ombi can be used as a download client for both Movies and TV Shows.
 
 ### Configuring Ombi
 
-- [Connecting Requestrr to Ombi](https://github.com/darkalfx/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
-- [Configuring Permissions](https://github.com/darkalfx/requestrr/wiki/Configuring-Ombi#configuring-permissions)
+- [Connecting Requestrr to Ombi](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
+- [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#configuring-permissions)
 
 ## Connecting Requestrr to Ombi
 
