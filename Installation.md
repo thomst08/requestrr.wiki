@@ -20,7 +20,7 @@ Make sure that you've installed [docker](https://docs.docker.com/install/) on yo
     -p 4545:4545 \
     -v path to config:/root/config \
     --restart=unless-stopped \
-    darkalfx/requestrr
+    thomst08/requestrr
 
 Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
 
@@ -28,7 +28,7 @@ Then open [http://localhost:4545](http://localhost4545) in your browser to acces
 
 ### For Docker-Compose
 
-A docker-compose file is provided [here](https://github.com/darkalfx/requestrr/blob/master/Requestrr.WebApi/docker-compose.yml), make sure to make sure to replace the **path to config** before running the script.
+A docker-compose file is provided [here](https://github.com/thomst08/requestrr/blob/master/Requestrr.WebApi/docker-compose.yml), make sure to make sure to replace the **path to config** before running the script.
 
 ### Updating for Docker
 
@@ -36,7 +36,7 @@ To update Requestrr once it's been installed via docker, type in the following c
 
     docker kill requestrr
     docker rm requestrr
-    docker pull darkalfx/requestrr
+    docker pull thomst08/requestrr
 
 Then run the docker command shown in the docker installation section to re-install Requestrr.
 
@@ -81,7 +81,7 @@ To check the status of the service you can use the following command
 
 ### Updating for Linux
 
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
 
 ## Windows
 
@@ -92,7 +92,7 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 
 ### Updating for Windows
 
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
 
 ## macOS
 
@@ -103,4 +103,4 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 
 ### Updating for macOS
 
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/darkalfx/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
