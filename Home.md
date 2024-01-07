@@ -14,4 +14,4 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 - [Where are the logs?](https://github.com/thomst08/requestrr/wiki/Where-are-the-logs%3F)
 
 
-If you require further assistance, don't hesitate to join our [discord](https://discord.gg/ATCM64M), we're always happy to help.
+If you require further assistance, don't hesitate to join our [discord](https://discord.gg/atjrUen5fJ), we're always happy to help.
