@@ -1,6 +1,3 @@
-Note: This is a modified version of the original Wiki, please go here for the original:
-https://github.com/darkalfx/requestrr/wiki
-
 Thank you for choosing Requestrr, below you find the documentation on how to get started and troubleshoot if you encounter any issues.
 
 ## Getting Started
