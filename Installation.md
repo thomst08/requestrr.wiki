@@ -16,11 +16,14 @@ Some users have reported that sometimes it takes a while for Unraid to realize t
 ## Docker
 Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
 
-    docker run --name requestrr \
-    -p 4545:4545 \
-    -v path to config:/root/config \
-    --restart=unless-stopped \
-    thomst08/requestrr
+```
+docker run -d \
+  --name requestrr \
+  -p 4545:4545 \
+  -v path to config:/root/config \
+  --restart=unless-stopped \
+  thomst08/requestrr
+```
 
 Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
 
@@ -42,33 +45,48 @@ Then run the docker command shown in the docker installation section to re-insta
 
 ## Linux
 
-Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases).
+Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
+Make sure to set update the permissions on the files, you will need to make sure you set the execute permission to Requestrr before it can run it.
+You can download, extract and set permissions with the following example commands, you will need to modify them to suit your needs.
+```
+wget https://github.com/thomst08/requestrr/releases/download/{url to latest file}.zip
+unzip ./requestrr-linux-{arch}.zip
+chmod +x ./requestrr-linux-{arch}/Requestrr.WebApi
+```
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
 ### Auto-Start on Linux
 
-Create a new file called **requestrr.service** inside of **/etc/systemd/system** then copy this content inside of the file:
+Follow the instructions to download Requestrr from above, once you have download the folders onto your computer, you will need to move the program into the ```/opt``` folder, you will also need to setup a user for Requestrr to run in, this could be root, however, it is recommended to setup it's own user. The following commands will guide you through this process, you may need to use ```sudo``` with these commands as you will need root access.
 
-    [Unit]
-    Description=Requestrr Daemon
-    After=syslog.target network.target
+```
+mv ./requestrr-linux-{arch} /opt/Requestrr
+adduser --system --group --no-create-home requestrr
+chown requestrr:requestrr -R /opt/Requestrr
+chmod +x /opt/Requestrr/Requestrr.WebApi
+```
 
-    [Service]
-    User=root
-    Group=root
-    Type=simple
-    WorkingDirectory=/opt/Requestrr/requestrr-linux-x64
-    ExecStart=/opt/Requestrr/requestrr-linux-x64/Requestrr.WebApi
-    TimeoutStopSec=20
-    KillMode=process
-    Restart=on-failure
+Create a new file called ```requestrr.service``` inside of ```/etc/systemd/system``` then copy this content inside of the file:
+```
+[Unit]
+Description=Requestrr Daemon
+After=syslog.target network.target
 
-    [Install]
-    WantedBy=multi-user.target
+[Service]
+User=requestrr
+Group=requestrr
+Type=simple
+WorkingDirectory=/opt/Requestrr/requestrr-linux-x64
+ExecStart=/opt/Requestrr/Requestrr.WebApi
+TimeoutStopSec=20
+KillMode=process
+Restart=on-failure
 
-Make sure to change the **/opt/Requestrr/requestrr-linux-x64** to wherever you unzipped the requestrr files.
+[Install]
+WantedBy=multi-user.target
+```
 
 Then open the terminal and execute the following commands
 
@@ -92,12 +110,16 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 
 ### Updating for Windows
 
-Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.  Make sure the new files are set to the correct user and the program has the execution permission
 
 ## macOS
 
-Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases).
+Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
+You may need to set the permissions to the program before you run it, if you extracted the program to you ```Applications`` folder, use the following command.
+```
+chmod -R +x /Applications/requestrr-osx-x64
+```
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
