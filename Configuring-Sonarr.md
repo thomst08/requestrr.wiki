@@ -7,7 +7,7 @@ Sonarr can be used as a download client for TV Shows.
 
 ## Connecting Requestrr to Sonarr
 
-### **#1** Select your Sonarr version (most people use version 2 as version 3 is not out yet)
+### **#1** Select your Sonarr version (version 4 is recommend)
 To find your version go in Sonarr then in System->Status->About 
 
 ![sonarrversion](https://i.imgur.com/iajIbKT.png)
