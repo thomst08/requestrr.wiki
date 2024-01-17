@@ -20,9 +20,9 @@
 
 ![createbot](https://i.imgur.com/OesI0Kv.png)
 
-### **#7** Enable the following two presence intent settings
+### **#7** Enable the following three presence intent settings
 
-![presenceintents](https://i.imgur.com/Pcuz5T9.png)
+![presenceintents](https://imgur.com/wakIcLv.png)
 
 ### **#8** Now copy the bot token
 
