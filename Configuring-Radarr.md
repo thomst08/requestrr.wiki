@@ -7,8 +7,8 @@ Radarr can be used as a download client for Movies.
 
 ## Connecting Requestrr to Radarr
 
-### **#1** Select your Radarr version (version 3 is recommended)
-To find your version go in Radarr then in System->Status->About 
+### **#1** Select your Radarr version (version 3 or higher is recommended)
+To find your version go in Radarr then in System->Status->About
 
 ![radarrversion](https://i.imgur.com/q3fuES1.png)
 
