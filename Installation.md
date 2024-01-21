@@ -45,7 +45,7 @@ Then run the docker command shown in the docker installation section to re-insta
 
 ## Linux
 
-Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)).
+Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
 
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
@@ -105,6 +105,8 @@ Make sure that you have stopped Requestrr, then download the latest version of R
 
 ## Windows
 
+Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
+
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
 Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
 
@@ -115,6 +117,8 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.  Make sure the new files are set to the correct user and the program has the execution permission
 
 ## macOS
+
+Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
 
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
 Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
