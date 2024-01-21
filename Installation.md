@@ -6,12 +6,16 @@
 - [Windows](https://github.com/thomst08/requestrr/wiki/Installation#windows)
 - [macOS](https://github.com/thomst08/requestrr/wiki/Installation#macos)
 
+<br />
+
 ## Unraid
 Install the [Unraid Communication Applications Plugin](https://forums.unraid.net/topic/38582-plug-in-community-applications/), then inside the plugin search for Requestrr and then click download.
 
 ### Updating for Unraid
 Unraid should automatically detect that updates are available and present you with an update button to click on.
 Some users have reported that sometimes it takes a while for Unraid to realize that's an update, apparently restarting Unraid fixes it.
+
+<br />
 
 ## Docker
 Make sure that you've installed [docker](https://docs.docker.com/install/) on your computer, then install Requestrr via docker by typing the following command:
@@ -35,13 +39,17 @@ A docker-compose file is provided [here](https://github.com/thomst08/requestrr/b
 
 ### Updating for Docker
 
-To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add _sudo_ for unix based OSes)
+To update Requestrr once it's been installed via docker, type in the following commands: (Might need to add ```sudo``` for Unix based Operating Systems)
 
     docker kill requestrr
     docker rm requestrr
     docker pull thomst08/requestrr
 
 Then run the docker command shown in the docker installation section to re-install Requestrr.
+
+**Note:** Requestrr can be set-up to update automatically using services designed to monitor docker containers such as [WatchTower](https://containrrr.dev/watchtower/)
+
+<br />
 
 ## Linux
 
@@ -54,7 +62,10 @@ You can download, extract and set permissions with the following example command
 ```
 wget https://github.com/thomst08/requestrr/releases/download/{url to latest file}.zip
 unzip ./requestrr-linux-{arch}.zip
+chmod -R +X ./requestrr-linux-{arch}/
 chmod +x ./requestrr-linux-{arch}/Requestrr.WebApi
+cd ./requestrr-linux-{arch}
+./Requestrr.WebApi
 ```
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
@@ -67,6 +78,7 @@ Follow the instructions to download Requestrr from above, once you have download
 mv ./requestrr-linux-{arch} /opt/Requestrr
 adduser --system --group --no-create-home requestrr
 chown requestrr:requestrr -R /opt/Requestrr
+chmod -R +X /opt/Requestrr/
 chmod +x /opt/Requestrr/Requestrr.WebApi
 ```
 
@@ -80,7 +92,7 @@ After=syslog.target network.target
 User=requestrr
 Group=requestrr
 Type=simple
-WorkingDirectory=/opt/Requestrr/requestrr-linux-x64
+WorkingDirectory=/opt/Requestrr
 ExecStart=/opt/Requestrr/Requestrr.WebApi
 TimeoutStopSec=20
 KillMode=process
@@ -91,30 +103,39 @@ WantedBy=multi-user.target
 ```
 
 Then open the terminal and execute the following commands
-
-    sudo systemctl enable requestrr.service
-    sudo systemctl start requestrr.service
+```
+systemctl enable requestrr.service
+systemctl start requestrr.service
+```
 
 To check the status of the service you can use the following command
 
-    sudo systemctl status requestrr.service
+```
+systemctl status requestrr.service
+```
 
 ### Updating for Linux
 
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+
+**Note:** make sure when applying the new files, any permissions you have set are reapplied as they can be lost during this process.  This can be done using the ```chmod``` commands from the install process.
+
+<br />
 
 ## Windows
 
 Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
 
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
-Extract the zip file into your target directory then run Requestrr.WebApi.exe to start the bot.
+Extract the zip file into your target directory then run ```Requestrr.WebApi.exe``` to start the bot.
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
 ### Updating for Windows
 
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.  Make sure the new files are set to the correct user and the program has the execution permission
+
+<br />
 
 ## macOS
 
@@ -127,8 +148,13 @@ You may need to set the permissions to the program before you run it, if you ext
 chmod -R +x /Applications/requestrr-osx-x64
 ```
 
+**Note:** This command may need to be ran with ```sudo```
+
+
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
 ### Updating for macOS
 
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
+
+After extracting the files, you may need to rerun the same permission command above.
