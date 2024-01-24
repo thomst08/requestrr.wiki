@@ -68,6 +68,14 @@ cd ./requestrr-linux-{arch}
 ./Requestrr.WebApi
 ```
 
+Optionally, you can use the ```tar.gz``` file to extract Requestrr, these files already have the correct permissions applied and only need to be extracted and run, an example of these commands is bellow.
+
+```
+tar -xzvf ./requestrr-linux-{arch}.tar.gz
+cd ./requestrr-linux-{arch}
+./Requestrr.WebApi
+```
+
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
 ### Auto-Start on Linux
@@ -142,7 +150,7 @@ Make sure that you have stopped Requestrr, then download the latest version of R
 Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
 
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
-Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
+Extract the zip (or tar.gz) file into your target directory then start the bot using `./Requestrr.WebApi`.
 You may need to set the permissions to the program before you run it, if you extracted the program to you ```Applications`` folder, use the following command.
 ```
 chmod -R +x /Applications/requestrr-osx-x64
