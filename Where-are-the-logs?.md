@@ -1,17 +1,28 @@
 # Table of Contents:
 
-- [Unraid](https://github.com/darkalfx/thomst08/wiki/Where-are-the-logs%3F#Unraid)
-- [Docker](https://github.com/darkalfx/thomst08/wiki/Where-are-the-logs%3F#Docker)
-- [Linux/Windows/macOS](https://github.com/thomst08/requestrr/wiki/Where-are-the-logs%3F#linuxwindowsmacos)
+- [Unraid](#unraid)
+- [Docker](#docker)
+- [Linux/Windows/macOS](#linuxwindowsmacos)
+
+<br />
 
 ## Unraid
-If you click on the container and you look to the far right, theres a log button, this should allow you to view the logs.
+If you click on the container icon, a context menu will open, in here you can select "Logs".  This should allow you to view the logs.
+
+[[images/logs/unraid.png]]
+
+<br />
+
 
 ## Docker
 To view the logs in docker, run the following command
 
     docker logs containername
 
+<br />
+
 ## Linux/Windows/macOS
 
 The logs are shown in the output of the process, to view them you will have to check the output (probably the console output) of the process.
+
+[[images/logs/os.png]]
