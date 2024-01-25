@@ -1,56 +1,118 @@
-### **#1** Open [http://localhost:4545](http://localhost4545) in your browser to access the web portal then login.
+# Steps
 
-### **#2** Then go in the Chat Clients page:
+1. [Open your Requestrr Web Portal](#1_open_your_requesterr_web_portal)
+1. [Click on "Chat Clients"](#2_click_on_chat_clients)
+1. [Open a new window to the Discord Developer Portal](#3_open_a_new_window_to-the_discord_developer_portal)
+1. [Copy the Application ID](#4_copy_the_application_id)
+1. [Paste in the Application ID](#5_paste-in-the-application-id)
+1. [Create the bot](#6_create_the_bot)
+1. [Enable the three "Privileged Gateway Intents"](#7_enable_the_three_privileged_gateway_intents)
+1. [Copy the bot token](#8_copy_the_bot_token)
+1. [Paste in the bot token](#9_paste_in_the_bot_token)
+1. [Test Bot Settings](#10_test_bot_settings)
+1. [Click "Save Changes"](#11_click_save_changes)
+1. [Create your Discord Server](#12_create_your_discord_server)
+1. [Copy the invite link](#13_copy_the_invite_link)
+1. [Go to the copied URL](#14_go_to_the_copied_url)
+1. [Add bot to your server](#15_add_bot_to_your_server)
+1. [Test the bot](#16_test_the_bot)
 
-![chatclients](https://i.imgur.com/3rU6Aqr.png)
 
-### **#3** Once you're there you'll need to go to the [Discord Developer Portal](https://discordapp.com/developers/applications), once you've logged in, create an application:
+<br />
 
-![newapplication](https://i.imgur.com/teL01H9.png)
+### **#1** Open your [Requesterr Web Portal](http://localhost4545) 
+Open your browser to access the web portal using [http://localhost:4545](http://localhost4545), then login.
 
-### **#4** Now copy the application id found here:
+<br />
 
-![clientid](https://i.imgur.com/6ZxrAk8.png)
+### **#2** Click on "Chat Clients"
+Click on the "Chat Clients" menu option on the left-hand side of the page:
 
-### **#5** Then paste it in Requestrr here:
+[[images/discord_bot_setup/step2.png]]
 
-![copyclientid](https://i.imgur.com/N4gENvf.png)
+<br />
 
-### **#6** Now go back in the developer portal and create a bot for the application
+### **#3** Open a new window to the [Discord Developer Portal](https://discordapp.com/developers/applications)
+Keep the Requestrr web portal open and open a new browser window/tab to the [Discord Developer Portal](https://discordapp.com/developers/applications), log into your Discord account and create an application:
 
-![createbot](https://i.imgur.com/OesI0Kv.png)
+[[images/discord_bot_setup/step3.png]]
 
-### **#7** Enable the following three presence intent settings
+<br />
 
-![presenceintents](https://imgur.com/wakIcLv.png)
+### **#4** Copy the Application ID
+Once on the new page, enter a name for your bot and give it a icon if you chose to, once your ready, copy the application ID:
 
-### **#8** Now copy the bot token
+[[images/discord_bot_setup/step4.png]]
 
-![copybottoken](https://i.imgur.com/feHdb5f.png)
+<br />
 
-### **#9** Then paste it in Requestrr here:
+### **#5** Paste in the Application ID
+Once copied, switch to the Requestrr web portal and paste the ID into the "Application Id" section found here:
 
-![pastebottoken](https://i.imgur.com/2SfYbwz.png)
+[[images/discord_bot_setup/step5.png]]
 
-### **#10** Now click on the Test Settings button, it should say that everything is good
+<br />
 
-![testsettings](https://i.imgur.com/JOHNBnx.png)
+### **#6** Create the bot
+Switch back to the developer portal, click "Bot" on the left hand side and click "Add Bot".
+
+[[images/discord_bot_setup/step6.png]]
+
+<br />
+
+### **#7** Enable the three "Privileged Gateway Intents"
+Enable the following three "Privileged Gateway Intents" settings:
+
+[[images/discord_bot_setup/step7.png]]
+
+<br />
+
+### **#8** Copy the bot token
+Scroll back to the top of the page and click the "Copy" button to copy the bots token, if you need to regenerate the token, it can be done here:
+
+[[images/discord_bot_setup/step8.png]]
+
+<br />
+
+### **#9** Paste in the bot token
+Switch back to Requestrrs web portal and  paste in the token here:
+
+[[images/discord_bot_setup/step9.png]]
+
+<br />
+
+### **#10** Test Bot Settings
+Click on the "Test Settings" button, if you have done everything correctly, it will let you know your settings are valid as seen here:
+
+[[images/discord_bot_setup/step10.png]]
 
 If not, then the error message will tell you what to do.
 
-### **#11** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+<br />
 
-![savechanges](https://i.imgur.com/BIu9ThT.png)
+### **#11** Click "Save Changes"
+Click on the "Save Changes" button at the bottom of the page to save the work we've done so far.
 
-### **#12** Now create a new Discord server that you'll invite the bot to, go on Discord and then do this
+[[images/discord_bot_setup/step11.png]]
 
-![discordnewserver](https://i.imgur.com/7UDVZDM.png)
+<br />
 
-### **#13** Once you finished creating the new Discord server, click on the Copy Invite Link button in Requestrr's web portal
+### **#12** Create your Discord Server
+Now create a new Discord server that you'll invite the bot to, go on Discord and click the "Add a Server" button.  If you have already set-up your Discord server, you can skip this step.
 
-![copyinvitelink](https://i.imgur.com/xLQ99oh.png)
+[[images/discord_bot_setup/step12.png]]
 
-### **#14** Copy the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
+<br />
+
+### **#13** Copy the invite link
+Once you finished creating the new Discord server, go back to the Requestrr web portal and click on the "Copy Invite Link"
+
+[[images/discord_bot_setup/step13.png]]
+
+<br />
+
+### **#14** Go to the copied URL
+Paste the URL that you got from the "Copy Invite Link" button in your browser's URL bar.
 
 If the button doesn't work, you can manually make the link yourself:
 https://discord.com/api/oauth2/authorize?client_id=YOURAPPLICATIONID&permissions=522304&scope=bot%20applications.commands
@@ -59,6 +121,7 @@ Simply replace **YOURAPPLICATIONID** by the application id we made earlier.
 
 If you instead choose to make your own link via the Discord Developer Portal make sure to give the bot the following permissions:
 
+```
     Read Messages
     Embed Links
     Read Message History
@@ -67,13 +130,20 @@ If you instead choose to make your own link via the Discord Developer Portal mak
     Manage Messages
     Mention @everyone
     Add Reactions
+```
 
-### **#15** You'll end up here, simply choose the discord server you created earlier to invite the bot into it:
+<br />
 
-![invitebot](https://i.imgur.com/VFl0wva.png)
+### **#15** Add bot to your server
 
-### **#16** Now that the bot has joined your server, it's time to test the bot.
+Once the link opens, simply choose the discord server you created earlier to invite the bot into it:
+
+[[images/discord_bot_setup/step15.png]]
+
+### **#16** Test the bot
+
+Now that the bot has joined your server, it's time to test the bot.
 
 Type **/** in the chat and you should see a list of commands pop up, select **/ping** and press enter, and the bot should reply **Pong**
 
-You're now ready to go back to the web portal and do the rest of the configuration in the Tv Shows and Movies pages.
+You're now ready to go back to the web portal and do the rest of the configuration in the TV Shows and Movie pages.
