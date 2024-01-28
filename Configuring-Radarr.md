@@ -1,60 +1,103 @@
+# Configuring Radarr
+
 Radarr can be used as a download client for Movies.
 
-### Configuring Radarr
+- [Connecting Requestrr to Radarr](#connecting-requestrr-to-radarr)
+    1. [Find your Radarr version](#1-find-your-radarr-version)
+    1. [Copy your Radarr API key](#2-copy-your-radarr-api-key)
+    1. [Paste in your Radarr API Key](#3-paste-in-your-radarr-api-key)
+    1. [Enter your Radarr Servers IP](#4-enter-your-radarr-servers-ip)
+    1. [Enter Radarr base URL](#5-enter-radarr-base-url)
+    1. [Test Settings](#6-test-settings)
+    1. [Load your Radarr Movie Settings](#7-load-your-radarr-movie-settings)
+    1. [Save your Settings](#8-save-your-settings)
+- [Configuring Extra Settings](#configuring-extra-settings)
+    - [Automatically monitor newly added movies](#automatically-monitor-newly-added-movies)
+    - [Automatically search for movie when request is made](#automatically-search-for-movie-when-request-is-made)
 
-- [Connecting Requestrr to Radarr](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#connecting-requestrr-to-radarr)
-- [Configuring Extra Settings](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#configuring-extra-settings)
+<br />
+<br />
 
-## Connecting Requestrr to Radarr
+# Connecting Requestrr to Radarr
 
-### **#1** Select your Radarr version (version 3 or higher is recommended)
-To find your version go in Radarr then in System->Status->About
+### **#1** Find your Radarr version
 
-![radarrversion](https://i.imgur.com/q3fuES1.png)
+To find your version go in Radarr, then go into System->Status->About.  Keep Radarr open in your browser.  This is important as Requestrr needs to know what version it is communicating with, Radarr verion 3 and above use API version 3, this needs to be selected in Requestrrs options, version 3 is default.<br />
+**Note:** Version 3 or higher is recommended.
 
-### **#2** Open Radarr in your browser, then go to in Radarr then Settings->General, then copy the API key
+[[images/radarr/step1.png]]
 
-![copyradarrkey](https://i.imgur.com/xTfK16U.png)
+<br />
 
-### **#3** Then in Requestrr, paste the api key in the api key field.
+### **#2** Copy your Radarr API key
 
-![pasteapikey](https://i.imgur.com/BzivMFK.png)
+On Radarr, go to Settings->General, then copy the API key, you can click on the copy icon to quickly copy the key.
 
-### **#4** Enter the host or IP address for Radarr (without the http://)
+[[images/radarr/step2.png]]
 
-![radarrhostname](https://i.imgur.com/kHZjV1x.png)
+<br />
 
-### **#5** Enter the base URL configured in Radarr, this is found in Radarr in Settings->General
+### **#3** Paste in your Radarr API Key
+Open up Requestrrs web portal if not already open, go to "Movies" on the left-hand side and make sure your "Download Client" is set to "Radarr". Once done, paste the API key in the "API Key" field.
 
-![radarrbaseurl](https://i.imgur.com/9icIcp9.png)
+[[images/radarr/step3.png]]
 
-Make sure that the base url is **exactly the same** in Requestrr as it is in Radarr.
+<br />
 
-![rebaseurl](https://i.imgur.com/Ecmjxt3.png)
+### **#4** Enter your Radarr Servers IP
+Enter the host or IP address for your Radarr Server (without the http://). <br />
+**Note:** If you are using Requestrr in a docker container, localhost address will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
 
-### **#6** Now click on the Test Settings button, it should say that everything is good
+[[images/radarr/step4.png]]
 
-![testsettings](https://i.imgur.com/VW3fZbj.png)
+<br />
+
+### **#5** Enter Radarr base URL
+If you use a base URL for Radarr, you will need to specify this in Requestrr.  To find this setting in Radarr, go into Settings->General
+
+[[images/radarr/step5-1.png]]
+
+Go back into your Requestrr window and make sure that the base url is **exactly the same** in Requestrr as it is in Radarr.  This setting can be blank if this is not used.
+
+[[images/radarr/step5-2.png]]
+
+<br />
+
+### **#6** Test Settings
+Now click on the Test Settings button, it should say that everything is good.
+
+[[images/radarr/step6.png]]
 
 If not, then the error message will tell you what to do.
 
-### **#7** Then click on all of the load buttons to load all of the different options from Radarr
+<br />
 
-![loadoptions](https://i.imgur.com/9OG0skV.png)
+### **#7** Load your Radarr Movie Settings
+By default, Requestrr will have one category for movies, you can edit this category and change the default settings for when a user requests a movie such as the location where the movie is stored. <br />
+If you would like multiple categories to store movies, you can edit/add new categories here.  Click the "Edit" button and edit each option for this category, you might need to click the load button next to a drop-down before all the options are ready.
 
-Then select the options that you want
+[[images/radarr/step7.png]]
 
-### **#8** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+<br />
 
-![savechanges](https://i.imgur.com/gkDLNs7.png)
+### **#8** Save your Settings
+Click on the "Save Changes" button at the bottom of the page to save the work we've done so far
+
+[[images/radarr/step8.png]]
 
 That's it, the bot should now be correctly connected to Radarr!
 
-## Configuring Extra Settings
+<br />
+<br />
+
+# Configuring Extra Settings
+
 
 ### Automatically monitor newly added movies
 
 Enabling this setting will automatically set requested movies as monitored in Radarr, meaning that eventually Radarr will automatically pick them up when new releases become available.
+
+<br />
 
 ### Automatically search for movie when request is made
 
