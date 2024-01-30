@@ -5,7 +5,7 @@ Radarr can be used as a download client for Movies.
 - [Connecting Requestrr to Radarr](#connecting-requestrr-to-radarr)
     1. [Find your Radarr version](#1-find-your-radarr-version)
     1. [Copy your Radarr API key](#2-copy-your-radarr-api-key)
-    1. [Paste in your Radarr API Key](#3-paste-in-your-radarr-api-key)
+    1. [Paste in your Radarr API key](#3-paste-in-your-radarr-api-key)
     1. [Enter your Radarr Servers IP](#4-enter-your-radarr-servers-ip)
     1. [Enter Radarr base URL](#5-enter-radarr-base-url)
     1. [Test Settings](#6-test-settings)
@@ -22,7 +22,7 @@ Radarr can be used as a download client for Movies.
 
 ### **#1** Find your Radarr version
 
-To find your version go in Radarr, then go into System->Status->About.  Keep Radarr open in your browser.  This is important as Requestrr needs to know what version it is communicating with, Radarr verion 3 and above use API version 3, this needs to be selected in Requestrrs options, version 3 is default.<br />
+To find your version go in Radarr, then go into System->Status->About.  Keep Radarr open in your browser.  This is important as Requestrr needs to know what version it is communicating with, Radarr version 3 and above use API version 3, this needs to be selected in Requestrrs options, version 3 is default.<br />
 **Note:** Version 3 or higher is recommended.
 
 [[images/radarr/step1.png]]
@@ -37,7 +37,7 @@ On Radarr, go to Settings->General, then copy the API key, you can click on the 
 
 <br />
 
-### **#3** Paste in your Radarr API Key
+### **#3** Paste in your Radarr API key
 Open up Requestrrs web portal if not already open, go to "Movies" on the left-hand side and make sure your "Download Client" is set to "Radarr". Once done, paste the API key in the "API Key" field.
 
 [[images/radarr/step3.png]]
@@ -46,7 +46,7 @@ Open up Requestrrs web portal if not already open, go to "Movies" on the left-ha
 
 ### **#4** Enter your Radarr Servers IP
 Enter the host or IP address for your Radarr Server (without the http://). <br />
-**Note:** If you are using Requestrr in a docker container, localhost address will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
+**Note:** If you are using Requestrr in a docker container, any localhost addresses will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
 
 [[images/radarr/step4.png]]
 
