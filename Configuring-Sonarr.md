@@ -1,62 +1,104 @@
+# Configuring Sonarr
+
 Sonarr can be used as a download client for TV Shows.
 
-### Configuring Sonarr
+- [Connecting Requestrr to Sonarr](#connecting-requestrr-to-sonarr)
+    1. [Find your Sonarr version](#1-find-your-sonarr-version)
+    1. [Copy your Sonarr API key](#2-copy-your-sonarr-api-key)
+    1. [Paste in your Sonarr API key](#3-paste-in-your-sonarr-api-key)
+    1. [Enter your Sonarr Services IP](#4-enter-your-sonarr-services-ip)
+    1. [Enter Sonarr base URL](#5-enter-sonarr-base-url)
+    1. [Test Settings](#6-test-settings)
+    1. [Load your Sonarr Media Settings](#7-load-your-sonarr-media-settings)
+    1. [Save your Settings](#8-save-your-settings)
+- [Configuring Extra Settings](#configuring-extra-settings)
 
-- [Connecting Requestrr to Sonarr](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#connecting-requestrr-to-sonarr)
-- [Configuring Extra Settings](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#configuring-extra-settings)
+<br />
+<br />
 
-## Connecting Requestrr to Sonarr
+# Connecting Requestrr to Sonarr
 
-### **#1** Select your Sonarr version (version 4 is recommend)
-To find your version go in Sonarr then in System->Status->About 
+### **#1** Find your Sonarr version
 
-![sonarrversion](https://i.imgur.com/iajIbKT.png)
+To find your Sonarr version, open Sonarr and go to System->Status->About.  Keep Sonarr open in your browser.  This is important as Requestrr needs to know what version it is communicating with.  The correct version will need to be selected in the "TV Show" section of Requestrr.
 
-### **#2** Open Sonarr in your browser, then go to in Sonarr then Settings->General, then copy the API key
+**Note:** Version 4 or higher is recommend.
 
-![copysonarrkey](https://i.imgur.com/xTfK16U.png)
+[[images/sonarr/step1.png]]
 
-### **#3** Then in Requestrr, paste the api key in the api key field.
+<br />
 
-![pasteapikey](https://i.imgur.com/N2j1qHq.png)
+### **#2** Copy your Sonarr API key
 
-### **#4** Enter the host or IP address for Sonarr (without the http://)
+On Sonarr, go to Settings->General, then copy the API key, you can click on the copy icon to quickly copy the key.
 
-![sonarrhostname](https://i.imgur.com/kHZjV1x.png)
+[[images/sonarr/step2.png]]
 
-### **#5** Enter the base URL configured in Sonarr, this is found in Sonarr in Settings->General
+<br />
 
-![sonarrbaseurl](https://i.imgur.com/RHJlKYs.png)
+### **#3** Paste in your Sonarr API key
+Open up Requestrrs web portal if not already open, go to "TV Shows" on the left-hand side and make sure your "Download Client" is set to "Sonarr".  Once done,  paste the API key into the "API Key" field.
 
-Make sure that the base url is **exactly the same** in Requestrr as it is in Sonarr.
+[[images/sonarr/step3.png]]
 
-![rebaseurl](https://i.imgur.com/y5qMOvW.png)
+<br />
 
-### **#6** Now click on the Test Settings button, it should say that everything is good
+### **#4** Enter your Sonarr Services IP
+Enter the host or IP address for Sonarr Server (without the http://). <br />
+**Note:** If you are using Requestrr in a docker container, any localhost addresses will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
 
-![testsettings](https://i.imgur.com/VW3fZbj.png)
+[[images/sonarr/step4.png]]
+
+<br />
+
+### **#5** Enter Sonarr base URL
+If you use a base URL for Sonarr, you will need to specify this in Requestrr.  To find this setting in Sonarr, go into Settings->General
+
+[[images/sonarr/step5-1.png]]
+
+Go back into your Requestrr window and make sure that the base url is **exactly the same** in Requestrr as it is in Sonarr.  This setting can be blank if this is not used.
+
+[[images/sonarr/step5-2.png]]
+
+<br />
+
+### **#6** Test Settings
+
+Now click on the Test Settings button, it should say that everything is good
+
+[[images/sonarr/step6.png]]
 
 If not, then the error message will tell you what to do.
 
-### **#7** Then click on all of the load buttons to load all of the different options from Sonarr
+<br />
 
-![loadoptions](https://i.imgur.com/xSIq3yk.png)
+### **#7** Load your Sonarr Media Settings
+By default, Requestrr will have one category for TV Shows, you can edit this category and change the default settings for when a user requests a TV Show, such as the location where the movie is stored. <br />
+If you would like multiple categories to store shows, you can edit/add new categories here.  Click the "Edit" button and edit each option for this category, you might need to click the load button next to a drop-down before all the options are ready.
 
-Then select the options that you want
+[[images/sonarr/step7.png]]
 
-### **#8** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+<br />
 
-![savechanges](https://i.imgur.com/gkDLNs7.png)
+### **#8** Save your Settings
+Click on the "Save Changes" button at the bottom of the page to save the work we've done so far.
+
+[[images/sonarr/step8.png]]
 
 That's it, the bot should now be correctly connected to Sonarr!
 
-## Configuring Extra Settings
+<br />
+<br />
+
+# Configuring Extra Settings
 
 ### Automatically monitor newly added tv shows
 
 This setting only affects the TV Show monitored status, the seasons will **always** be set be monitored in Sonarr.
 
 Enabling this setting will automatically set requested tv shows as monitored in Sonarr, meaning that eventually Sonarr will automatically pick them up when new releases become available.
+
+<br />
 
 ### Automatically search for episodes when a request is made
 
