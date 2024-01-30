@@ -9,7 +9,7 @@ Radarr can be used as a download client for Movies.
     1. [Enter your Radarr Servers IP](#4-enter-your-radarr-servers-ip)
     1. [Enter Radarr base URL](#5-enter-radarr-base-url)
     1. [Test Settings](#6-test-settings)
-    1. [Load your Radarr Movie Settings](#7-load-your-radarr-movie-settings)
+    1. [Load your Radarr Media Settings](#7-load-your-radarr-media-settings)
     1. [Save your Settings](#8-save-your-settings)
 - [Configuring Extra Settings](#configuring-extra-settings)
     - [Automatically monitor newly added movies](#automatically-monitor-newly-added-movies)
@@ -72,7 +72,7 @@ If not, then the error message will tell you what to do.
 
 <br />
 
-### **#7** Load your Radarr Movie Settings
+### **#7** Load your Radarr Media Settings
 By default, Requestrr will have one category for movies, you can edit this category and change the default settings for when a user requests a movie such as the location where the movie is stored. <br />
 If you would like multiple categories to store movies, you can edit/add new categories here.  Click the "Edit" button and edit each option for this category, you might need to click the load button next to a drop-down before all the options are ready.
 
