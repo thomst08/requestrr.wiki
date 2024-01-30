@@ -12,7 +12,7 @@ Sonarr can be used as a download client for TV Shows.
     1. [Load your Sonarr Media Settings](#7-load-your-sonarr-media-settings)
     1. [Save your Settings](#8-save-your-settings)
 - [Configuring Extra Settings](#configuring-extra-settings)
-    - [Automatically monitor newly added tv shows](#-automatically-monitor-newly-added-tv-shows)
+    - [Automatically monitor newly added tv shows](#automatically-monitor-newly-added-tv-shows)
     - [Automatically search for episodes when a request is made](#automatically-search-for-episodes-when-a-request-is-made)
 
 <br />
