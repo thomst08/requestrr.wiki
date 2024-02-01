@@ -8,7 +8,7 @@ Radarr can be used as a download client for Movies.
     1. [Paste in your Radarr API key](#3-paste-in-your-radarr-api-key)
     1. [Enter your Radarr Servers IP](#4-enter-your-radarr-servers-ip)
     1. [Enter Radarr base URL](#5-enter-radarr-base-url)
-    1. [Test Settings](#6-test-settings)
+    1. [Test your Settings](#6-test-your-settings)
     1. [Load your Radarr Media Settings](#7-load-your-radarr-media-settings)
     1. [Save your Settings](#8-save-your-settings)
 - [Configuring Extra Settings](#configuring-extra-settings)
@@ -63,7 +63,7 @@ Go back into your Requestrr window and make sure that the base url is **exactly 
 
 <br />
 
-### **#6** Test Settings
+### **#6** Test your Settings
 Now click on the Test Settings button, it should say that everything is good.
 
 [[images/radarr/step6.png]]

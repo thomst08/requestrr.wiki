@@ -6,9 +6,9 @@ Sonarr can be used as a download client for TV Shows.
     1. [Find your Sonarr version](#1-find-your-sonarr-version)
     1. [Copy your Sonarr API key](#2-copy-your-sonarr-api-key)
     1. [Paste in your Sonarr API key](#3-paste-in-your-sonarr-api-key)
-    1. [Enter your Sonarr Services IP](#4-enter-your-sonarr-services-ip)
+    1. [Enter your Sonarr Servers IP](#4-enter-your-sonarr-servers-ip)
     1. [Enter Sonarr base URL](#5-enter-sonarr-base-url)
-    1. [Test Settings](#6-test-settings)
+    1. [Test your Settings](#6-test-your-settings)
     1. [Load your Sonarr Media Settings](#7-load-your-sonarr-media-settings)
     1. [Save your Settings](#8-save-your-settings)
 - [Configuring Extra Settings](#configuring-extra-settings)
@@ -45,7 +45,7 @@ Open up Requestrrs web portal if not already open, go to "TV Shows" on the left-
 
 <br />
 
-### **#4** Enter your Sonarr Services IP
+### **#4** Enter your Sonarr Servers IP
 Enter the host or IP address for Sonarr Server (without the http://). <br />
 **Note:** If you are using Requestrr in a docker container, any localhost addresses will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
 
@@ -64,7 +64,7 @@ Go back into your Requestrr window and make sure that the base url is **exactly 
 
 <br />
 
-### **#6** Test Settings
+### **#6** Test your Settings
 
 Now click on the Test Settings button, it should say that everything is good
 
