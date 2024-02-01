@@ -1,74 +1,157 @@
+# Configuring Overseerr
+
 Overseerr can be used as a download client for both Movies and TV Shows.
 
-### Configuring Overseerr
+- [Connecting Requestrr to Overseerr](#connecting-requestrr-to-overseerr)
+    1. [Disable CSRF in Overseerr](#1-disable-csrf-in-overseerr)
+    1. [Copy your Overseerr API Key](#2-copy-your-overseerr-api-key)
+    1. [Paste in your Overseerr API Key](#3-paste-in-your-overseerr-api-key)
+    1. [Enter your Overseerr Servers IP](#4-enter-your-overseerr-servers-ip)
+    1. [Test your Settings](#5-test-your-settings)
+    1. [Save your Settings](#6-save-your-settings)
+    1. []()
+- [Configuring Extra Settings](#-configuring-extra-settings)
+    - [Configuring Permissions](#configuring-permissions)
+        - [Default Overseerr User ID](#default-overseerr-user-id)
+        - [How to link a discord user to an Overseerr user](#how-to-link-a-discord-user-to-an-overseerr-user)
+            1. [Enable Developer Mode in Discord](#1-enable-developer-mode-in-discord)
+            1. [Copy Discord User ID](#2-copy-discord-user-id)
+            1. [Paste User ID into Overseerr](#3-paste-user-id-into-overseerr)
+            1. [Save the user](#4-save-the-user)
+    - [Enabling Issues submissions](#-enabling-issues-submissions)
 
-- [Connecting Requestrr to Overseerr](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#connecting-requestrr-to-overseerr)
-- [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#configuring-permissions)
+<br />
+<br />
 
-## Connecting Requestrr to Overseerr
+# Connecting Requestrr to Overseerr
 
-### **#1** Open Overseerr in your browser, then login, go to the Settings page and then make sure CSRF protection is **disabled**
+### **#1** Disable CSRF in Overseerr
 
-![copyoverseerrcsrf](https://i.imgur.com/Js12SFQ.png)
+CSRF in Overseerr needs to be disabled for Requestrr to fully interact with Overseer, to do this, open Overseerr in your browser, then login. <br />
+Go to the Settings page and then make sure CSRF protection is **disabled**
 
-This setting **must be disabled** for Requestrr to work.
+[[images/overseerr/step1.png]]
 
-### **#2** Still in Overseerr setting's page, copy the API key
+<br />
 
-![copyoverseerrapikey](https://i.imgur.com/Lk0SoNU.png)
+### **#2** Copy your Overseerr API Key
 
-### **#3** Then in Requestrr, paste the api key in the api key field.
+Before closing Overseerr, copy the API key found in the settings page.
 
-![pasteapikey](https://i.imgur.com/7RSA6Ak.png)
+[[images/overseerr/step2.png]]
 
-### **#4** Enter the host or IP address for Overseerr (without the http://)
+<br />
 
-![overseerrhostname](https://i.imgur.com/zvWHad3.png)
+### **#3** Paste in your Overseerr API Key
 
-### **#5** Now click on the Test Settings button, it should say that everything is good
+Open Requstrr, go into the  section you would like to connect Overseerr to ("Movie" or "TV Show"), select "Overseerr" in the "Download Client", paste the API key in the "API Key" field.
 
-![testsettings](https://i.imgur.com/VW3fZbj.png)
+[[images/overseerr/step3.png]]
+
+<br />
+
+### **#4** Enter your Overseerr Servers IP
+
+Enter the host or IP address for Overseerr Server (without the http://). <br />
+**Note:** If you are using Requestrr in a docker container,  any localhost addresses will not work, you should use your servers local IP address in this situation (e.g. 192.168.0.10)
+
+[[images/overseerr/step4.png]]
+
+<br />
+
+### **#5** Test your Settings
+
+Now click on the Test Settings button, it should say that everything is good
+
+[[images/overseerr/step5.png]]
 
 If not, then the error message will tell you what to do.
 
-### **#6** Click on the Save Changes button at the bottom of the page to save the work we've done so far
+<br />
 
-![savechanges](https://i.imgur.com/gkDLNs7.png)
+### **#6** Save your Settings
+
+Click on the "Save Changes" button at the bottom of the page to save the work we've done so far.
+
+[[images/overseerr/step6.png]]
 
 That's it, the bot should now be correctly connected to Overseerr!
+
+<br />
+
+# Configuring Extra Settings
+
 
 ## Configuring Permissions
 
 ### Default Overseerr User ID
 
-Requestrr supports per user permission coming from Overseerr, this means that you can link all of your discord users to Overseerr users in order to manage your quotas/permissions/etc in Overseerr, and the bot will respect those settings.
+Requestrr supports per user permission coming from Overseerr, this means that you can link all of your discord users to Overseerr users in order to manage your quotas/permissions/etc, in Overseerr, and the bot will respect those settings.
 
 Whenever a request is made through the bot and the bot is unable to find a "linked" user, it will then use permissions from the Default Overseerr User ID configured in Requestrr's web portal.
 
-First get the User ID in Overseerr of the user you want to use the permissions from:
+First get the ID of your Overseerr user, this can be found by going into "Users" and clicking "Edit" on your selected user or simply clicking on the user.  The ID is found under their user-name at the top:
 
-![defaultapiuser](https://i.imgur.com/FDOZJds.png)
+[[images/overseerr/perm_step1.png]]
 
-Then write the user ID in requestrr here:
+When in the "Movies" or "TV Show" section, enter the ID into the "Default Overseerr User ID for requests":
 
-![defaultapiuser](https://i.imgur.com/Qd5MpuX.png)
+[[images/overseerr/perm_step2.png]]
 
 If you don't manually specify a default Overseerr User ID, then the bot will auto-approve all requests.
 
+<br />
+
 ### How to link a discord user to an Overseerr user
 
-**#1** Go in Discord enable developer mode:
+#### **#1** Enable Developer Mode in Discord
 
-![developermode](https://i.imgur.com/ldS8q9k.png)
+Go into Discord and enable developer mode, to do this, go into "User Settings", "Advanced" under the "App Settings" section, from here, you can enable "Developer Mode":
 
-**#2** Find the discord that you wish to link to Overseerr, right click his name in discord and click Copy ID:
+[[images/overseerr/link_step1.png]]
 
-![copyid](https://i.imgur.com/EGhFsXj.png)
+<br />
 
-**#3** Now go in Overseerr, create a new user, then go into that user's Notification Preferences and paste the ID that you got from discord in the discord field:
+#### **#2** Copy Discord User ID
 
-![overseerrdiscordid](https://i.imgur.com/RohuSPU.png)
+Find the Discord user that you wish to link to Overseerr, right click their name in Discord and click "Copy User ID":
 
-**#4** Save the user
+[[images/overseerr/link_step2.png]]
 
-That's it, now whenever that discord user makes a request through the bot, the permissions/quotas you set for the Overseerr user will be applied.
+<br />
+
+#### **#3** Paste User ID into Overseerr
+
+Now go in Overseerr, create or go into "Edit Settings" for the user you want to connect, make sure you are on the "General" tab and paste the User ID that you got from Discord in the "Discord User ID" field:
+
+[[images/overseerr/link_step3.png]]
+
+<br />
+
+#### **#4** Save the user
+
+Click "Save Changes" down the bottom. <br />
+That's it, now whenever that Discord user makes a request through the bot, the permissions/quotas you set for the Overseerr user will be applied.
+
+<br />
+
+## Enabling Issues submissions
+
+Requestrr allows for the submission of "Issues" to Overseerr, this enables users to report issues with linked media. <br />
+To do this simple enable "Use Issues" in the "Movies" or "TV Shows" section/s.
+
+[[images/overseerr/issue_step1.png]]
+
+Users will be able to submit issues using the ```/issue``` command.
+Users will need to enter the category they wish to submit to with the media's name, e.g. ```/issue movie deadpool``` or ```/issue tv south park```. <br />
+Upon submitting, the user will need to select from already managed media for any matching names to make sure the correct media is selected, then chose the type of issue, the user can make a submission and fill in a report of the issue.
+
+[[images/overseerr/issue_step2.png]]
+
+[[images/overseerr/issue_step3.png]]
+
+
+Issues will be reported in Overseerr and can be viewed there.  <br />
+**Note:** Issues do not link to the user who created the issue.
+
+[[images/overseerr/issue_step4.png]]
