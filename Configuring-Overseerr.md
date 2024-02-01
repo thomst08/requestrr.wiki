@@ -9,7 +9,6 @@ Overseerr can be used as a download client for both Movies and TV Shows.
     1. [Enter your Overseerr Servers IP](#4-enter-your-overseerr-servers-ip)
     1. [Test your Settings](#5-test-your-settings)
     1. [Save your Settings](#6-save-your-settings)
-    1. []()
 - [Configuring Extra Settings](#-configuring-extra-settings)
     - [Configuring Permissions](#configuring-permissions)
         - [Default Overseerr User ID](#default-overseerr-user-id)
