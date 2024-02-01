@@ -9,7 +9,7 @@ Overseerr can be used as a download client for both Movies and TV Shows.
     1. [Enter your Overseerr Servers IP](#4-enter-your-overseerr-servers-ip)
     1. [Test your Settings](#5-test-your-settings)
     1. [Save your Settings](#6-save-your-settings)
-- [Configuring Extra Settings](#-configuring-extra-settings)
+- [Configuring Extra Settings](#configuring-extra-settings)
     - [Configuring Permissions](#configuring-permissions)
         - [Default Overseerr User ID](#default-overseerr-user-id)
         - [How to link a discord user to an Overseerr user](#how-to-link-a-discord-user-to-an-overseerr-user)
@@ -17,7 +17,7 @@ Overseerr can be used as a download client for both Movies and TV Shows.
             1. [Copy Discord User ID](#2-copy-discord-user-id)
             1. [Paste User ID into Overseerr](#3-paste-user-id-into-overseerr)
             1. [Save the user](#4-save-the-user)
-    - [Enabling Issues submissions](#-enabling-issues-submissions)
+    - [Enabling Issues submissions](#enabling-issues-submissions)
 
 <br />
 <br />
