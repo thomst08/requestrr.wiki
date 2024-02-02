@@ -22,3 +22,5 @@
 <br />
 
 - [Where are the logs?](https://github.com/thomst08/requestrr/wiki/Where-are-the-logs%3F)
+- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400](https://github.com/thomst08/requestrr/wiki/Other-Issues#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400)
+- [I don't see my issue / I need help!](https://github.com/thomst08/requestrr/wiki/Other-Issues#i-dont-see-my-issue--i-need-help)
