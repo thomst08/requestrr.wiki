@@ -1,8 +1,9 @@
 # Table of Contents:
 
-- [Docker Remove](#docker-remove)
-- [Linux / Windows / macOS](#linuxwindowsmacos)
-- [Unraid](#unraid)
+- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400](#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400)
+    - [Docker Remove](#docker-remove)
+    - [Linux / Windows / macOS](#linuxwindowsmacos)
+    - [Unraid](#unraid)
 
 <br />
 
@@ -49,3 +50,10 @@ Once enabled, double check what is listed next to "By:" under Requestrr.  If thi
 If it is not showing the correct name, click on the Requestrr icon in the list, this will open a context menu, click on "edit".  This will take you to a new window.  Once here, update the "Repository" text-box to say ```thomst08/requestrr:latest```, click "Done" down the bottom once done.  When you are back in the main docker screen, click "force update" next to Requestrr, this should update you to the latest version.
 
 [[images/troubleshooting/unraid-repo.png]]
+
+<br />
+
+## I don't see my issue / I need help!
+
+If you require further assistance, don't hesitate to join our [discord](https://discord.gg/atjrUen5fJ), we're always happy to help. <br />
+Submit a post in the support section, you might find someone else is having a similar issue.
