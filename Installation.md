@@ -1,10 +1,10 @@
 # Table of Contents:
 
-- [Unraid](https://github.com/thomst08/requestrr/wiki/Installation#unraid)
-- [Docker](https://github.com/thomst08/requestrr/wiki/Installation#docker)
-- [Linux](https://github.com/thomst08/requestrr/wiki/Installation#linux)
-- [Windows](https://github.com/thomst08/requestrr/wiki/Installation#windows)
-- [macOS](https://github.com/thomst08/requestrr/wiki/Installation#macos)
+- [Unraid](#unraid)
+- [Docker](#docker)
+- [Linux](#linux)
+- [Windows](#windows)
+- [macOS](#macos)
 
 <br />
 
