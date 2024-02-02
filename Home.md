@@ -3,10 +3,24 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 ## Getting Started
 
 - [Installation](https://github.com/thomst08/requestrr/wiki/Installation)
+    - [Unraid](https://github.com/thomst08/requestrr/wiki/Installation#unraid)
+    - [Docker](https://github.com/thomst08/requestrr/wiki/Installation#docker)
+    - [Linux](https://github.com/thomst08/requestrr/wiki/Installation#linux)
+    - [Windows](https://github.com/thomst08/requestrr/wiki/Installation#windows)
+    - [macOS](https://github.com/thomst08/requestrr/wiki/Installation#macos)
 - [Connecting the bot to Discord](https://github.com/thomst08/requestrr/wiki/Connecting-the-bot-to-Discord)
 - [Configuring Radarr](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr)
+    - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#connecting-requestrr-to-radarr)
+    - [Automatically monitor newly added movies](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#automatically-monitor-newly-added-movies)
+    - [Automatically search for movie when request is made](https://github.com/thomst08/requestrr/wiki/Configuring-Radarr#automatically-search-for-movie-when-request-is-made)
 - [Configuring Sonarr](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr)
+    - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#connecting-requestrr-to-sonarr)
+    - [Automatically monitor newly added tv shows](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#automatically-monitor-newly-added-tv-shows)
+    - [Automatically search for episodes when a request is made](https://github.com/thomst08/requestrr/wiki/Configuring-Sonarr#automatically-search-for-episodes-when-a-request-is-made)
 - [Configuring Overseerr](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr)
+    - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#connecting-requestrr-to-overseerr)
+    - [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#configuring-permissions)
+    - [Enabling Issues submissions](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#enabling-issues-submissions)
 - [Configuring Ombi](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi)
 
 ## Troubleshooting
