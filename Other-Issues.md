@@ -4,6 +4,7 @@
     - [Docker Remove](#docker-remove)
     - [Linux / Windows / macOS](#linuxwindowsmacos)
     - [Unraid](#unraid)
+- [I don't see my issue / I need help!](#i-dont-see-my-issue--i-need-help)
 
 <br />
 
