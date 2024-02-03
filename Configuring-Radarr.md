@@ -81,7 +81,7 @@ If you would like multiple categories to store movies, you can edit/add new cate
 <br />
 
 ### **#8** Save your Settings
-Click on the "Save Changes" button at the bottom of the page to save the work we've done so far
+Click on the "Save Changes" button at the bottom of the page to save the work we've done so far.
 
 [[images/radarr/step8.png]]
 
