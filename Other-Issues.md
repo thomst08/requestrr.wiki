@@ -8,9 +8,9 @@
 
 <br />
 
-## Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400
+## Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond"
 
-These problems are common when on an older version of Requestrr (v2.1.3 or lower). <br />
+These problems are common when on an older version of Requestrr (v2.1.3 or lower), if you are using an older version, follow these instructions to update to the newest version. <br />
 Requestrr's repository changed for both GitHub and docker, this means that a lot of old installs need to be manually updated.  After updating, this fixes a lot of the common issues as this is due to changes with Discord and using older code/packages in the older versions.
 
 To update Requestrr, you can simply remove and reinstall your application, follow the install process after removing the program, you can use your old settings as these are compatible.
