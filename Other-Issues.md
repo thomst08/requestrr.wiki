@@ -1,14 +1,15 @@
 # Table of Contents:
 
-- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond"](#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400--the-application-did-not-respond)
+- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond" | I'm on an older version](#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400--the-application-did-not-respond--im-on-an-older-version)
     - [Docker Remove](#docker-remove)
     - [Linux / Windows / macOS](#linuxwindowsmacos)
     - [Unraid](#unraid)
+- [I can request Movies but I cannot request any TV Shows to Sonarr](#i-can-request-movies-but-i-cannot-request-any-tv-shows-to-sonarr)
 - [I don't see my issue / I need help!](#i-dont-see-my-issue--i-need-help)
 
 <br />
 
-## Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond"
+## Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond" | I'm on an older version
 
 These problems are common when on an older version of Requestrr (v2.1.3 or lower), if you are using an older version, follow these instructions to update to the newest version. <br />
 Requestrr's repository changed for both GitHub and docker, this means that a lot of old installs need to be manually updated.  After updating, this fixes a lot of the common issues as this is due to changes with Discord and using older code/packages in the older versions.
@@ -51,6 +52,16 @@ Once enabled, double check what is listed next to "By:" under Requestrr.  If thi
 If it is not showing the correct name, click on the Requestrr icon in the list, this will open a context menu, click on "edit".  This will take you to a new window.  Once here, update the "Repository" text-box to say ```thomst08/requestrr:latest```, click "Done" down the bottom once done.  When you are back in the main docker screen, click "force update" next to Requestrr, this should update you to the latest version.
 
 [[images/troubleshooting/unraid-repo.png]]
+
+<br />
+
+## I can request Movies but I cannot request any TV Shows to Sonarr
+
+Sonarr version 4 came out around the start of 2024, there was an issue found with API calls between version 3 and 4 from Requestrr, a common issue is after upgrading Sonarr, you can have issues submitting requests.
+
+This is a simple fix, simply go into your "TV Show" section of Requestrr and change the "Version" setting for Sonarr to Version 4.
+
+If you have set-up a new instance of Requestrr and are still using Sonarr version 3, make sure this drop-down is set to version 3.
 
 <br />
 
