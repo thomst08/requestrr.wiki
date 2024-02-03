@@ -22,6 +22,8 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
     - [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#configuring-permissions)
     - [Enabling Issues submissions](https://github.com/thomst08/requestrr/wiki/Configuring-Overseerr#enabling-issues-submissions)
 - [Configuring Ombi](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi)
+    - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
+    - [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#configuring-permissions)
 
 <br />
 
