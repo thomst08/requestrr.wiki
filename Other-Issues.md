@@ -1,6 +1,6 @@
 # Table of Contents:
 
-- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400](#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400)
+- [Bot is stuck at "**Sending...**" | [111 /ConnectionCl] [Info ] Connection terminated (1000, '') In Logs | Bad request: 400 | "The application did not respond"](#bot-is-stuck-at-sending--111-connectioncl-info--connection-terminated-1000--in-logs--bad-request-400--the-application-did-not-respond)
     - [Docker Remove](#docker-remove)
     - [Linux / Windows / macOS](#linuxwindowsmacos)
     - [Unraid](#unraid)
