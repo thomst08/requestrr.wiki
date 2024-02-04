@@ -60,6 +60,7 @@ To ignore, add // eslint-disable-next-line to the line before.
 
 **Note:** Add -r to target a build for a select runtime if needed. An example of this is ```dotnet publish -c release -o publish -r linux-x64```
 
+<br />
 
 ## Building Docker Containers
 
