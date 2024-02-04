@@ -56,9 +56,18 @@ Then run the docker command shown in the docker installation section to re-insta
 Requestrr is a .NET project, before you can run it on your system, make sure at least .NET 6 runtime is installed. (.NET 8 can be found [here](https://dotnet.microsoft.com/download/dotnet/8.0)).
 
 Download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest).
-Extract the zip file into your target directory then start the bot using `./Requestrr.WebApi`.
-Make sure to set update the permissions on the files, you will need to make sure you set the execute permission to Requestrr before it can run it.
-You can download, extract and set permissions with the following example commands, you will need to modify them to suit your needs.
+Extract the ```tar``` file into your target directory then start the bot using `./Requestrr.WebApi`.
+Use the following commands to download, extract and run Requestrr.
+
+```
+wget https://github.com/thomst08/requestrr/releases/download/{url to latest file}.tar.gz
+tar -xzvf ./requestrr-linux-{arch}.tar.gz
+cd ./requestrr-linux-{arch}
+./Requestrr.WebApi
+```
+
+Optionally, you can use the ```zip``` file to extract Requestrr, but be aware, these files do not contain Unix permissions, you will need to manually set them up, an example of these commands is bellow.
+
 ```
 wget https://github.com/thomst08/requestrr/releases/download/{url to latest file}.zip
 unzip ./requestrr-linux-{arch}.zip
@@ -68,13 +77,7 @@ cd ./requestrr-linux-{arch}
 ./Requestrr.WebApi
 ```
 
-Optionally, you can use the ```tar.gz``` file to extract Requestrr, these files already have the correct permissions applied and only need to be extracted and run, an example of these commands is bellow.
-
-```
-tar -xzvf ./requestrr-linux-{arch}.tar.gz
-cd ./requestrr-linux-{arch}
-./Requestrr.WebApi
-```
+**Note:** Zip versions of Linux will be removed in future releases.  Scripts should be changed to use the ```tar``` files instead.
 
 Then open [http://localhost:4545](http://localhost:4545) in your browser to access the web portal.
 
@@ -82,15 +85,18 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 
 Follow the instructions to download Requestrr from above, once you have download the folders onto your computer, you will need to move the program into the ```/opt``` folder, you will also need to setup a user for Requestrr to run in, this could be root, however, it is recommended to setup it's own user. The following commands will guide you through this process, you may need to use ```sudo``` with these commands as you will need root access.
 
+To setup a user for Requestrr, use the following command:
+```
+adduser --system --group --no-create-home requestrr
+```
+The following command will move Requestrr to the ```/opt/``` folder and change the permissions to the Requestrr user. 
+
 ```
 mv ./requestrr-linux-{arch} /opt/Requestrr
-adduser --system --group --no-create-home requestrr
 chown requestrr:requestrr -R /opt/Requestrr
-chmod -R +X /opt/Requestrr/
-chmod +x /opt/Requestrr/Requestrr.WebApi
 ```
 
-Create a new file called ```requestrr.service``` inside of ```/etc/systemd/system``` then copy this content inside of the file:
+Next, create a new file called ```requestrr.service``` inside of ```/etc/systemd/system``` then copy this content inside of the file:
 ```
 [Unit]
 Description=Requestrr Daemon
