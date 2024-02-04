@@ -37,3 +37,9 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
 <br />
 
 If you require further assistance, don't hesitate to join our [discord](https://discord.gg/atjrUen5fJ), we're always happy to help.
+
+<br />
+
+## Creating Builds
+
+For anyone who would like to create their own build of Requestrr, you can follow the instructions laid out [here](https://github.com/thomst08/requestrr/wiki/Build-Instructions).
