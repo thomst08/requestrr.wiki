@@ -16,7 +16,7 @@ This guide is here to help those who want to build their own versions or to help
 
 This project runs on dotNet 6, it also uses Node.js, make sure the following things are installed in your development environment:
 
-- [dotNet 6 or higher SDK](https://dotnet.microsoft.com/download)
+- [dotNet 6](https://dotnet.microsoft.com/download/dotnet-core/6.0) or [higher SDK](https://dotnet.microsoft.com/download)
 - [Node.js](https://nodejs.org/) (You will need npm to be working)
 
 **Note:** You can install npm via brew on mac. On mac you might need to re-install your XCode command line tools. See [here](https://medium.com/flawless-app-stories/gyp-no-xcode-or-clt-version-detected-macos-catalina-anansewaa-38b536389e8d).
