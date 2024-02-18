@@ -17,6 +17,7 @@ Ombi can be used as a download client for both Movies and TV Shows.
         1. [Copy Discord User ID](#2-copy-discord-user-id)
         1. [Paste User ID into Ombi](#3-paste-user-id-into-ombi)
         1. [Save the user](#4-save-the-user)
+    - [Enabling Issues submissions](#enabling-issues-submissions)
 
 <br />
 <br />
@@ -131,3 +132,37 @@ Now go in Ombi, create or go into "Edit" for the user you want to connect, paste
 
 Click the "Update" or "Create" (for a new user) button down the bottom. <br />
 That's it, now whenever that discord user makes a request through the bot, the permissions/quotas you set for the Ombi user will be applied.
+
+<br />
+
+## Enabling Issues submissions
+
+Before enabling issues, make sure to enable issues in Ombi and create categories for issues to be submitted to.
+
+This can be done by going into Setting -> Configuration -> Issues. <br />
+Make sure Issues is "Enabled" and add your custom categories in the "Add Category" section.
+
+[[images/ombi/issue_setup1.png]]
+
+[[images/ombi/issue_setup2.png]]
+
+Requestrr allows for the submission of "Issues" to Ombi, this enables users to report issues with linked media. <br />
+To do this simple enable "Use Issues" in the "Movies" or "TV Shows" section/s.
+
+[[images/ombi/issue_step1.png]]
+
+Users will be able to submit issues using the ```/issue``` command.
+Users will need to enter the category they wish to submit to with the media's name, e.g. ```/issue movie deadpool``` or ```/issue tv south park```. <br />
+Upon submitting, the user will need to select from already managed media for any matching names to make sure the correct media is selected, then chose the type of issue, the user can make a submission and fill in a report of the issue.
+
+[[images/ombi/issue_step2.png]]
+
+[[images/ombi/issue_step3.png]]
+
+
+Issues will be reported in Ombi and can be viewed there. <br />
+**Note:** Due to an issue, some movies or TV shows may not link correctly in Ombi, this is due to movies or shows not being linked correctly in Ombi, this appears to only effect TV shows, and does not stop the issue showing in "Issues" section, it may however, not be on the show/movie page when viewing the media.
+
+[[images/ombi/issue_step4.png]]
+
+[[images/ombi/issue_step5.png]]
