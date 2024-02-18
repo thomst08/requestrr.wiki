@@ -29,7 +29,20 @@ docker run -d \
   thomst08/requestrr
 ```
 
-Make sure to replace the **path to config** by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
+Make sure to replace the ```path to config``` by the path on your computer where you wish to store Requestrr's configuration, failure to do this will result in a **loss of all settings** whenever you will update Requestrr.
+
+If you need a configuration folder created and docker setup with no issues (and you are using Linux), you can use the follow commands:
+
+```
+mkdir /opt/Requestrr
+mkdir /opt/Requestrr/config
+docker run -d \
+  --name requestrr \
+  -p 4545:4545 \
+  -v /opt/Requestrr/config:/root/config \
+  --restart=unless-stopped \
+  thomst08/requestrr
+```
 
 Then open [http://localhost:4545](http://localhost4545) in your browser to access the web portal.
 
