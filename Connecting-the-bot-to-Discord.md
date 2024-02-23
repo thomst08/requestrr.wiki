@@ -1,24 +1,28 @@
-# Steps
+# Configuring Bot Settings
 
-1. [Open your Requestrr Web Portal](#1-open-your-requesterr-web-portal)
-1. [Click on "Chat Clients"](#2-click-on-chat-clients)
-1. [Open a new window to the Discord Developer Portal](#3-open-a-new-window-to-the-discord-developer-portal)
-1. [Copy the Application ID](#4-copy-the-application-id)
-1. [Paste in the Application ID](#5-paste-in-the-application-id)
-1. [Create the bot](#6-create-the-bot)
-1. [Enable the three "Privileged Gateway Intents"](#7-enable-the-three-privileged-gateway-intents)
-1. [Copy the bot token](#8-copy-the-bot-token)
-1. [Paste in the bot token](#9-paste-in-the-bot-token)
-1. [Test Bot Settings](#10-test-bot-settings)
-1. [Click "Save Changes"](#11-click-save-changes)
-1. [Create your Discord Server](#12-create-your-discord-server)
-1. [Copy the invite link](#13-copy-the-invite-link)
-1. [Go to the copied URL](#14-go-to-the-copied-url)
-1. [Add bot to your server](#15-add-bot-to-your-server)
-1. [Test the bot](#16-test-the-bot)
+- [Steps](#steps)
+    1. [Open your Requestrr Web Portal](#1-open-your-requesterr-web-portal)
+    1. [Click on "Chat Clients"](#2-click-on-chat-clients)
+    1. [Open a new window to the Discord Developer Portal](#3-open-a-new-window-to-the-discord-developer-portal)
+    1. [Copy the Application ID](#4-copy-the-application-id)
+    1. [Paste in the Application ID](#5-paste-in-the-application-id)
+    1. [Create the bot](#6-create-the-bot)
+    1. [Enable the three "Privileged Gateway Intents"](#7-enable-the-three-privileged-gateway-intents)
+    1. [Copy the bot token](#8-copy-the-bot-token)
+    1. [Paste in the bot token](#9-paste-in-the-bot-token)
+    1. [Test Bot Settings](#10-test-bot-settings)
+    1. [Click "Save Changes"](#11-click-save-changes)
+    1. [Create your Discord Server](#12-create-your-discord-server)
+    1. [Copy the invite link](#13-copy-the-invite-link)
+    1. [Go to the copied URL](#14-go-to-the-copied-url)
+    1. [Add bot to your server](#15-add-bot-to-your-server)
+    1. [Test the bot](#16-test-the-bot)
+- [Creating custom language file](#creating-custom-language-file)
 
 
 <br />
+
+# Steps
 
 ### **#1** Open your [Requesterr Web Portal](http://localhost4545) 
 Open your browser to access the web portal using [http://localhost:4545](http://localhost4545), then login.
@@ -147,3 +151,43 @@ Now that the bot has joined your server, it's time to test the bot.
 Type **/** in the chat and you should see a list of commands pop up, select **/ping** and press enter, and the bot should reply **Pong**
 
 You're now ready to go back to the web portal and do the rest of the configuration in the TV Shows and Movie pages.
+
+
+
+# Creating custom language file
+
+Requestrr supports custom language files, these files need to be created and added to the ```locales``` folder.  Once done, the file will need to be selected in the "Chat clients" section.
+
+
+To start, make a copy of a current lanaguage file located in the ```locales``` folder or [here](https://github.com/thomst08/requestrr/blob/master/Requestrr.WebApi/locales/english.json).  Rename this copy to an appropriate name, then edit this file (using Notepad, VSCode, etc). Make sure to only change the the text on the right-hand side and maintain the JSON struction.  See an example bellow:
+
+```json
+{
+....
+  "Discord.Command.Movie.Request.Title.Name": "text-for-requesting-movie",
+  "Discord.Command.Movie.Request.Title.Description": "Test used for the description when requesting a movie",
+....
+}
+```
+
+If you are using docker, you will need to insert the new language file into the locales folder, this can be done with like the following example.
+
+Assuming you have the follow folder setup for your Requestrr
+```/opt/Requestrr/``` and in this folder, you have:
+```
+./config
+./example.json
+```
+
+Resetup your docker container with an extra volumn:
+```-v /opt/Requestrr/example.json:/root/locales/example.json```
+
+Full example:
+```
+docker run -d
+    -v /opt/Requestrr/config:/root/config
+    -v /opt/Requestrr/example.json:/root/locales/example.json
+    -p 4545:4545
+    --restart=unless-stopped
+    thomst08/requestrr
+```
