@@ -191,3 +191,6 @@ docker run -d
     --restart=unless-stopped
     thomst08/requestrr
 ```
+<br />
+
+**Caution:** Using a custom langauge file is supported, however, your custom file will need contain all the most most recent propities from the your current build, if any propities is missing, this can result in an error when running Requestrr.
