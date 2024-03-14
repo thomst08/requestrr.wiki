@@ -189,7 +189,7 @@ Make sure that you have stopped Requestrr, then download the latest version of R
 
 After extracting the files, you may need to rerun the same permission command above.
 
-
+<br />
 
 ## Other Setups
 ### Hotio Setup
