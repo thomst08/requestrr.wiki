@@ -5,6 +5,9 @@
 - [Linux](#linux)
 - [Windows](#windows)
 - [macOS](#macos)
+- [Other Setups](#other-setups)
+  - [Hotio Setup](#hotio-setup)
+
 
 <br />
 
@@ -185,3 +188,12 @@ Then open [http://localhost:4545](http://localhost:4545) in your browser to acce
 Make sure that you have stopped Requestrr, then download the latest version of Requestrr [here](https://github.com/thomst08/requestrr/releases/latest) and then extract it over your current installation folder, when it asks if you want to overwrite files, choose to overwrite all files (you will not lose any settings) then start Requestrr again.
 
 After extracting the files, you may need to rerun the same permission command above.
+
+
+
+## Other Setups
+### Hotio Setup
+
+Hotio have a collection of awesome containers! If this setup suits you better, you are more then welcome to use their containers.
+
+Setup can be found [here](https://hotio.dev/containers/requestrr/)

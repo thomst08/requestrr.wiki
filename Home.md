@@ -8,6 +8,7 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
     - [Linux](https://github.com/thomst08/requestrr/wiki/Installation#linux)
     - [Windows](https://github.com/thomst08/requestrr/wiki/Installation#windows)
     - [macOS](https://github.com/thomst08/requestrr/wiki/Installation#macos)
+    - [Hotio Setup](https://github.com/thomst08/requestrr/wiki/Installation#hotio-setup)
 - [Connecting the bot to Discord](https://github.com/thomst08/requestrr/wiki/Connecting-the-bot-to-Discord)
     - [Steps](https://github.com/thomst08/requestrr/wiki/Connecting-the-bot-to-Discord#steps)
     - [Creating custom language file](https://github.com/thomst08/requestrr/wiki/Connecting-the-bot-to-Discord#creating-custom-language-file)
