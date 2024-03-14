@@ -6,6 +6,7 @@
     - [Unraid](#unraid)
 - [I can request Movies but I cannot request any TV Shows to Sonarr](#i-can-request-movies-but-i-cannot-request-any-tv-shows-to-sonarr)
 - [I don't see my issue / I need help!](#i-dont-see-my-issue--i-need-help)
+- [I have forgotten my username/password for Requestrr](#i-have-forgotten-my-usernamepassword-for-requestrr)
 
 <br />
 
@@ -69,3 +70,24 @@ If you have set-up a new instance of Requestrr and are still using Sonarr versio
 
 If you require further assistance, don't hesitate to join our [discord](https://discord.gg/atjrUen5fJ), we're always happy to help. <br />
 Submit a post in the support section, you might find someone else is having a similar issue.
+
+<br />
+
+## I have forgotten my username/password for Requestrr
+
+You can correct this two ways, option 2 is recommended:
+1. If you want to clear your settings completely, remove the ``settings.json`` file in your config folder, however, you will lose all your bot settings and need to reset it up again doing this.  Once removed, restart Requestrr and you will need to resetup all your settings again.
+1. Open the ``settings.json`` file in your config folder and remove the text in "Username" and "Password", your config file will look something like:
+
+```json
+{
+    "Authentication": {
+        "Username": "",
+        "Password": "",
+        ...
+    },
+    ...
+}
+```
+
+Make sure Requestrr is closed when doing this and once done, start Requestrr and you should be propted to enter a username and password when going to Requestrrs web portal.
