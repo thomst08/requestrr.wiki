@@ -7,6 +7,10 @@
 - [macOS](#macos)
 - [Other Setups](#other-setups)
   - [Hotio Setup](#hotio-setup)
+- [Advanced Options](#advanced-options)
+  - [Program/Command Line Arguments](#programcommand-line-arguments)
+  - [Changing the configuration folder location](#changing-the-configuration-folder-location)
+
 
 
 <br />
@@ -197,3 +201,71 @@ After extracting the files, you may need to rerun the same permission command ab
 Hotio have a collection of awesome containers! If this setup suits you better, you are more then welcome to use their containers.
 
 Setup can be found [here](https://hotio.dev/containers/requestrr/)
+
+
+<br />
+
+## Advanced Options
+### Program/Command Line Arguments
+
+Requestrr supports arguments when executing, the following arguments are supported.
+- -h, --help
+  - Prints the following message
+```
+Requestrr version: {version number}
+Description:
+  A chatbot used to connectservices like Sonarr/Radarr/Overseerr/Ombi to Discord
+
+Options:
+  -h, --help           Displays the help message and exits the program
+  -c, --config-dir     Change the config folder
+                       Example: Requestrr.WebApi.exe -c "C:\Requestrr\config"
+                                Requestrr.WebApi -c /opt/Requestrr/config
+                                Requestrr.WebApi.exe -c ./config
+  -p, --port           Change the port of Requestrr, this will update the config file
+                       This allows for the changing of the port used for Requestrr, eg: http://localhost:port
+                       Example: Requestrr.WebApi.exe -p 4546
+                                Requestrr.WebApi --port 4547
+  -u, --base-url       Change the base URL of Requestrr, this will update the config file
+                       This allows the changing of the base URL to access Requestrr, eg: http://localhost:4545/baseURL
+                       Example: Requestrr.WebApi.exe -u "/requestrr"
+                                Requestrr.WebApi --base-url "/"
+                                Requestrr.WebApi.exe -u ""
+
+```
+- -c, --config-dir
+  - Allows the overriding of the configuration folder, by default, Requestrr loads the configuration folders location from the ``appsettings.json`` file, this command will ignore this file and locate the settings in the specified location, if the folder or settings to not exist, then it will tryed to create them.
+- -p, --port
+  - This allows you to change the port number for Requestrr, this will update the ``settings.json`` file and becomes permanent after the first run, this argument only needs to be run once for it to apply.
+- -u, --base-url
+  - This allows you to change the base URL for Requestrr, this will update the ``settings.json`` file and becomes permanent after the first run, this argument only needs to be run once for it to apply.
+
+<br />
+
+### Changing the configuration folder location
+
+By default, Requestrr stores all config files in a folder called ``config`` in the root folder of the applications, this folder contains ``settings.json``, ``notification.json`` and any temp files and folders.
+
+This folder can be moved permanently without needing command arguments, this can we done in the ``appsettings.json`` file located in the root folder of the application.
+
+```json
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConfigFolder": "./config"
+}
+```
+
+Change the "ConfigFolder" to a new path, this is relitive to the applications exacutables location, however, this can be a full path.
+For example, if you wish to safe the config in ``opt/Requestrr/config``, the setting will be:
+
+```json
+{
+  ...
+  "ConfigFolder": "/opt/Requestrr/config"
+}
+```
