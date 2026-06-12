@@ -121,9 +121,15 @@ Find the Discord user that you wish to link to Overseerr, right click their name
 
 #### **#3** Paste User ID into Overseerr
 
+For Seerr version `3.3.0` and above, you will need to enable the `Discord Notification Agent`, this is done first by going into `Settings`, `Notifications`, clicking the `Discord` section and making sure `Enable Agent` and `Enable Mentions` is ticked.  Without these settings, you cannot access the Discord Id section for each user.  You can disable these setting after setting/changing the Discord Id, but this will need to be done each time.  At the current time, `Webhook URL` is required, but you can fill this in with an invalid address such as `http://domain.fake` so this does not contain Discord.
+
 Now go in Overseerr, create or go into "Edit Settings" for the user you want to connect, make sure you are on the "General" tab and paste the User ID that you got from Discord in the "Discord User ID" field:
 
 [[images/overseerr/link_step3.png]]
+
+Note: for Seerr version `3.3.0` and above, when in the user screen, you will need to go into the `Notifications` section and click on the `Discord` notification settings.  This will not show if the `Discord Notification Agent` is not enabled and/or `Mentions` is not enabled.  In here you can add multiple Discord Id's for that user as required, this will work with Requestrr version `2.1.10` and above.
+
+[[images/overseerr/link_step3_b.png]]
 
 <br />
 
