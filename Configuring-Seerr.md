@@ -18,6 +18,7 @@ Seerr can be used as a download client for both Movies and TV Shows.
             1. [Paste User ID into Seerr](#3-paste-user-id-into-seerr)
             1. [Save the user](#4-save-the-user)
     - [Enabling Issues submissions](#enabling-issues-submissions)
+    - [Enabling approval and denying requests](#enabling-approval-and-denying-requests)
 
 <br />
 <br />

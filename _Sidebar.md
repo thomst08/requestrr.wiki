@@ -32,6 +32,7 @@
     - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
     - [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#configuring-permissions)
     - [Enabling Issues submissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#enabling-issues-submissions)
+    - [Enabling approval and denying requests](https://github.com/thomst08/requestrr/wiki/Configuring-Seerr#enabling-approval-and-denying-requests)
 
 <br />
 
