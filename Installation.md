@@ -214,7 +214,7 @@ Requestrr supports arguments when executing, the following arguments are support
 ```
 Requestrr version: {version number}
 Description:
-  A chatbot used to connectservices like Sonarr/Radarr/Overseerr/Ombi to Discord
+  A chatbot used to connectservices like Sonarr/Radarr/Seerr/Ombi to Discord
 
 Options:
   -h, --help           Displays the help message and exits the program
