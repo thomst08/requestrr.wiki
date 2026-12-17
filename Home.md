@@ -36,6 +36,10 @@ Thank you for choosing Requestrr, below you find the documentation on how to get
     - [Steps](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#connecting-requestrr-to-ombi)
     - [Configuring Permissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#configuring-permissions)
     - [Enabling Issues submissions](https://github.com/thomst08/requestrr/wiki/Configuring-Ombi#enabling-issues-submissions)
+- [Request Logs](https://github.com/thomst08/requestrr/wiki/Request-Logs)
+    - [Enabling Request Logging](https://github.com/thomst08/requestrr/wiki/Request-Logs#enabling-request-logging)
+    - [Logging to a Discord Channel](https://github.com/thomst08/requestrr/wiki/Request-Logs#logging-to-a-discord-channel)
+    - [Viewing the Logs](https://github.com/thomst08/requestrr/wiki/Request-Logs#viewing-the-logs)
 
 <br />
 

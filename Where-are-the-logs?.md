@@ -1,3 +1,7 @@
+**Note:** This page is for Requestrrs application logs, used for troubleshooting. If you are looking for the history of requests made through the bot, see [Request Logs](https://github.com/thomst08/requestrr/wiki/Request-Logs).
+
+<br />
+
 # Table of Contents:
 
 - [Unraid](#unraid)
