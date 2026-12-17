@@ -179,4 +179,6 @@ You can also change the emoji's used for approving or denying a request.
 
 Enabling `Delete the admin channel message once a request is approved or denied` will remove the request from the admin channel(s) once it has been approved or denied, keeping the channel clear of finished requests. The requester's own message is not deleted and will still show if their request was approved or denied. If the message can't be deleted for any reason, it will be updated as normal instead.
 
+If request approval is turned off again, the bot stops checking pending requests with Seerr and ignores any reactions to request messages, new pending requests will no longer show the approve/deny reactions. Requests that were still waiting are remembered for 7 days in case approval is turned back on, after that they are forgotten.
+
 [[images/seerr/approval_step1.png]]
