@@ -14,6 +14,7 @@ Sonarr can be used as a download client for TV Shows.
 - [Configuring Extra Settings](#configuring-extra-settings)
     - [Automatically monitor newly added tv shows](#automatically-monitor-newly-added-tv-shows)
     - [Automatically search for episodes when a request is made](#automatically-search-for-episodes-when-a-request-is-made)
+    - [Automatically tag requests with Discord username](#automatically-tag-requests-with-discord-username)
 
 <br />
 <br />
@@ -105,3 +106,11 @@ Enabling this setting will automatically set requested tv shows as monitored in 
 ### Automatically search for episodes when a request is made
 
 Enabling this setting will automatically search for **missing** episodes within a request so that they can be downloaded immediately.
+
+<br />
+
+### Automatically tag requests with Discord username
+
+Enabling this setting will add a tag to each requested TV show in Sonarr with the Discord username of the person who requested it. This makes it easy to see who requested what, as TV shows can be filtered by tag in Sonarr.
+
+The tag is named `requestrr-` followed by the Discord username in lower case, with any character that isn't a letter, number or `-` replaced by a `-` (e.g. the user `John_Doe` will get the tag `requestrr-john-doe`). The tag is created in Sonarr automatically the first time that user makes a request, and is added alongside any tags set on the category. If the TV show is already in Sonarr, its existing tags are kept. If the tag can't be created, the request will still go through, just without the tag.

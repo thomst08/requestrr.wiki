@@ -14,6 +14,7 @@ Lidarr can be used as a download client for Music.
 - [Configuring Extra Settings](#configuring-extra-settings)
     - [Automatically monitor newly added music](#automatically-monitor-newly-added-music)
     - [Automatically search for music when request is made](#automatically-search-for-music-when-request-is-made)
+    - [Automatically tag requests with Discord username](#automatically-tag-requests-with-discord-username)
 
 <br />
 <br />
@@ -102,3 +103,11 @@ Enabling this setting will automatically set requested music as monitored in Lid
 ### Automatically search for music when request is made
 
 Enabling this setting will automatically search for requested music so that they can be downloaded immediately.
+
+<br />
+
+### Automatically tag requests with Discord username
+
+Enabling this setting will add a tag to each requested artist in Lidarr with the Discord username of the person who requested it. This makes it easy to see who requested what, as artists can be filtered by tag in Lidarr.
+
+The tag is named `requestrr-` followed by the Discord username in lower case, with any character that isn't a letter, number or `-` replaced by a `-` (e.g. the user `John_Doe` will get the tag `requestrr-john-doe`). The tag is created in Lidarr automatically the first time that user makes a request, and is added alongside any tags set on the category. If the artist is already in Lidarr, its existing tags are kept. If the tag can't be created, the request will still go through, just without the tag.

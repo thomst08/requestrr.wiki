@@ -177,4 +177,6 @@ To set this up, go into the `Chat clients` section in the admin portal and enabl
 
 You can also change the emoji's used for approving or denying a request.
 
+Enabling `Delete the admin channel message once a request is approved or denied` will remove the request from the admin channel(s) once it has been approved or denied, keeping the channel clear of finished requests. The requester's own message is not deleted and will still show if their request was approved or denied. If the message can't be deleted for any reason, it will be updated as normal instead.
+
 [[images/seerr/approval_step1.png]]
